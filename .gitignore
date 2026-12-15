@@ -6,5 +6,6 @@ venv/
 .env
 .env.*
 *.log
-.vscode/
+.vscode/*
+!.vscode/settings.json
 .idea/
