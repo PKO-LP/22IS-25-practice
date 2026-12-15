@@ -9,3 +9,7 @@ venv/
 .vscode/*
 !.vscode/settings.json
 .idea/
+
+# Локальные ответы преподавателя. Никогда не публиковать.
+day_*_teacher_ans/
+**/day_*_teacher_ans/
