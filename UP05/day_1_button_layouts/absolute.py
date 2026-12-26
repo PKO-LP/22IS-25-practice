@@ -1,19 +1,10 @@
-import sys
+import tkinter as tk
 
-from PySide6.QtWidgets import QApplication, QPushButton, QWidget
+window = tk.Tk()
+window.title("Позиционирование кнопки")
+window.geometry("600x400")
 
+button = tk.Button(window, text="Кнопка")
+button.place(width=120, height=40)
 
-app = QApplication(sys.argv)
-
-window = QWidget()
-window.setWindowTitle("Абсолютное позиционирование")
-window.resize(600, 400)
-
-button = QPushButton("Кнопка", window)
-button.resize(120, 40)
-
-# Задание: найдите метод абсолютного позиционирования и укажите здесь
-# параметры, необходимые для получения заданного положения кнопки.
-
-window.show()
-sys.exit(app.exec())
+window.mainloop()
