@@ -6,3 +6,4 @@
 
 1. [День 1. Позиционирование кнопки](day_1_button_layouts/README.md)
 2. [День 2. Размер и положение окна](day_2_window_geometry/README.md)
+3. [День 3. Позиционирование надписи](day_3_label_layouts/README.md)
